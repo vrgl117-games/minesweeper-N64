@@ -60,11 +60,11 @@ $(PROG_NAME).z64: $(PROG_NAME).bin $(PROG_NAME).dfs
 	$(CHKSUM64PATH) $@
 
 setup:		##    Create dev environment (docker image).
-	@docker build -q -t build  - < Dockerfile > /dev/null
+	@docker build -t build  - < Dockerfile
 
 resetup:	##  Force recreate the dev environment (docker image).
 	@echo "Rebuilding dev environment in docker..."
-	@ docker build -q -t build  --no-cache  - < Dockerfile > /dev/null
+	@ docker build -t build  --no-cache  - < Dockerfile
 
 cen64:		##    Start rom in CEN64 emulator.
 	@echo "Starting cen64..."

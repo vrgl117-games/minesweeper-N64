@@ -50,7 +50,7 @@ void rdp_draw_sprite_with_texture(sprite_t *sprite, int x, int y)
     // Load sprite in TMEM (texture memory)
     rdp_load_texture(0, 0, MIRROR_DISABLED, sprite);
     // Draw sprite
-    rdp_draw_sprite(0, x, y);
+    rdp_draw_sprite(0, x, y, MIRROR_DISABLED);
 }
 
 typedef struct

@@ -1,0 +1,4 @@
+minesweeper-*
+!minesweeper-64.z64
+filesystem/
+*.o
